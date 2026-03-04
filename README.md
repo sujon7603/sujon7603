@@ -1,7 +1,6 @@
-(https://pbs.twimg.com/profile_banners/1366791699020742657/1772591552/600x200)
 ### Hi there 👋, This is Hasanul Islam Sujon
 #### Web Developer | Problem Solver | Lifelong Learner
-![Web Developer | Problem Solver | Lifelong Learner]
+![Web Developer | Problem Solver | Lifelong Learner](https://pbs.twimg.com/profile_banners/1366791699020742657/1772591552/600x200)
 
 Software Developer skilled in Java, Python, JavaScript, and R.
 
